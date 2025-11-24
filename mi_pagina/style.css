@@ -1,0 +1,63 @@
+body{
+    font-family: Arial, sans-serif;/* Define la fuente general y un fondo para toda la página */
+    padding: 20px;
+    background-color: #e78b8b;
+}
+
+h1{
+    text-align: center;/* Centra el título principal */
+}
+
+.carrusel{
+    display: flex;/* Usa Flexbox para ordenar los productos en fila */
+    justify-content: center;/* Centra todas las tarjetas horizontalmente */
+    gap: 20px;/* Espacio entre tarjetas */
+    flex-wrap: wrap;/* Permite que bajen de línea si no entran */
+}
+
+.carrusel .producto img {
+    width: 200px; /* ancho fijo */
+    height: 200px; /* alto fijo */
+    object-fit: cover; /* recorta la imagen */
+}
+
+button.comprar {
+    background-color: #7093df;
+    color: rgb(0, 0, 0);
+}
+
+.producto{
+    background: #915682;/* Cada tarjeta tiene fondo con tono a un violeta */
+    border: 1px solid #000000;/* Borde oscuro */
+    border-radius: 10px;/* Esquinas redondeadas */
+    width: 200px;/* Tamaño fijo */
+    padding: 10px;/* Espaciado interno */
+    text-align: center;/* Contenido centrado */
+    box-shadow: 2px 2px 10px rgba(0, 0, 0,0.1);/* Sombra para que parezca una tarjeta elevada */
+}
+
+.producto img{
+    width: 100%;/* La imagen se ajusta al ancho de la tarjeta */
+    border-radius: 5px;
+}
+
+.producto a{
+    display: block;/* El enlace ocupa toda una línea */
+    margin-bottom: 10px;
+    color: #007bff;/* Boton azul */
+    text-decoration: none;
+}
+.producto a:hover{
+    text-decoration: underline;/* Subrayado al pasar el mouse */
+}
+.producto form button{
+    background-color: #28a745;/* Botón verde */
+    color: rgb(0, 0, 0);
+    border: none;
+    padding: 8px 12px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+.producto form button:hover{
+    background-color: #218838;/* Tonalidad más oscura al hacer hover */
+}
